@@ -1,6 +1,4 @@
-Décret-Loi constitutionnel No. 003 du 27 mai 1997 relatif à l’organisation et à l’exercice du pouvoir en République Démocratique du Congo
-Le Président de la République,
-Vu la déclaration de prise de pouvoir par l’Alliance des Forces Démocratiques pour la Libération du Congo (AFDL) du 17 mai 1997;
-Vu la Nécessité et l’urgence,
-Décrète:
-Chapitre1er: Des dispositions générales
+- Les articles 1, 5, 8, 9, 12, 13, 14, 19, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 39 et 40 sont des nouvelles dispositions portées par le Décret-Loi Constitutionnel n ° 9612000 du lerjuillet 2000.
+- L'article 3 a été modifié et complété par le Décret-Loi Constitutionnel n ° 074 du 25 mai 1998 (J.O. n° Spécial mai 1998).
+- Les articles 11 et 34 ont été modifiés et complétés par le Décret-Loi Constitutionnel n ° 96/2000 du lerjuillet 2000.
+Chapitre Ier : DES DISPOSITIONS GENERALES

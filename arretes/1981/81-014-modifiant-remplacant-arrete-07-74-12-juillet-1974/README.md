@@ -1,0 +1,22 @@
+# ARRÊTÉ DÉPARTEMENTAL 81/014 du 23 février 1981 modifiant et remplaçant l’arrêté 07/74 du 12 juillet 1974 portant règlement intérieur de la commission nationale de l’emploi des étrangers
+
+Texte : <https://www.leganet.be/Legislation/DroitSocial/AD.81.014.23.02.1981.htm> (Leganet).
+
+En vigueur : 1981-02-23 (« — Le présent arrêté entre en vigueur à la date de sa signature. »).
+
+| Fichier | Début |
+| --- | --- |
+| [preambule](preambule.md) | ARRÊTÉ DÉPARTEMENTAL 81/014 du 23 février 1981 modifiant et remplaçant l’arrêté 07/74 du 1 |
+| [art-001](art-001.md) | Article 1 — La commission nationale de l’emploi des étrangers, créée auprès du ministère d |
+| [art-002](art-002.md) | Article 2 — La présence de chaque membre aux réunions de la commission est obligatoire. To |
+| [art-003](art-003.md) | Article 3 — La commission ne peut siéger valablement qu’à la majorité absolue de ses membr |
+| [art-004](art-004.md) | Article 4 — Les réunions de la commission sont présidées par le représentant du ministère  |
+| [art-005](art-005.md) | Article 5 — Le président procède à l’ouverture et à la clôture de chaque séance et dirige  |
+| [art-006](art-006.md) | Article 6 — Le procès-verbal de la séance précédente ainsi que la documentation nécessaire |
+| [art-007](art-007.md) | Article 7 — La commission se prononce à la majorité simple des membres présents sur chaque |
+| [art-009](art-009.md) | Article 9 — Les procès-verbaux de réunions de la commission sont conservés dans les archiv |
+| [art-010](art-010.md) | Article 10 — Le secrétariat est appelé: – à vérifier le contenu de chaque dossier de deman |
+| [art-011](art-011.md) | Article 11 — En cas de nécessité, pour raison d’information ou de documentation, le minist |
+| [art-012](art-012.md) | Article 12 — À la fin de chaque séance, les jetons de présence sont distribués aux membres |
+| [art-013](art-013.md) | Article 13 — Est abrogé l’arrêté 07/74 du 12 juillet 1974 portant règlement intérieur de l |
+| [art-014](art-014.md) | Article 14 — Le présent arrêté entre en vigueur à la date de sa signature. |

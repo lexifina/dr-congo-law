@@ -1,6 +1,6 @@
 # ARRETE Article 1er : Est annulé l’Arrêté n° 055/93 du 13 juillet 1993 portant création d’une parcelle de terre affectée à un service public située dans la Commune de la Gombe, Ville de Kinshasa. Article 2 : Est réhabilité, le numéro cadastral 2897, Commune de la Gombe, propriété de l’Etat congolais
 
-Texte : <https://www.leganet.be/Legislation/JO/2003/numeros/2003.15.pdf> (Leganet).
+Journal officiel (JO) du 2003-08-01. Texte : <https://www.droitcongolais.info/files/620.07.03-Decret-du-18-juillet-2003_Numero-impot.pdf>.
 
 En vigueur : 1993-07-13 (« Le présent arrêté entre en vigueur à la date de sa signature. »).
 

@@ -1,0 +1,1 @@
+# Art. 9bis. En application de l'article 71,2° de la loi 81-003 du 17 juillet 1981 portant statut du personnel de carrière des services publics de l'État, l'abandon de poste ou le défaut de reprendre le service à l'expiration d'un congé ou d'une exclusion temporaire peut être constaté par un procès-verbal dressé par l'autorité hiérarchique et contresigné par deux témoins.

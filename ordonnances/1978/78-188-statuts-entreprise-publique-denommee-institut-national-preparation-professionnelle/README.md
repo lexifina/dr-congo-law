@@ -1,6 +1,6 @@
 # ORDONNANCE 78-188 du 5 mai 1978 portant statuts d’une entreprise publique dénommée «Institut national de préparation professionnelle», en abrégé: «I.N.P.P.». TITRE Ier DISPOSITIONS GÉNÉRALES
 
-Texte : <https://www.leganet.be/Legislation/DroitSocial/Secu/O.78.188.05.05.1978.htm> (Leganet).
+Texte : <http://droitcongolais.info/files/5.42.-Ordonnance-du-5-mai-1978_Institut-national-de-preparation-professionnelle.pdf>.
 
 En vigueur : 1978-05-05 (« — Le commissaire d’État au Travail et à la Prévoyance sociale et celui au Portefeuille sont chargés, chacun en ce qui le concerne, de l’exécution de la présente ordonnance, qui entre en vigueur à la date de sa signature. »).
 

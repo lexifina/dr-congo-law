@@ -1,6 +1,6 @@
 # LOI 78-013 du 11 juillet 1978 portant régime général des archives
 
-Texte : <http://droitcongolais.info/files/5.83.-Loi-du-11-juillet-1978_Archives_regime-general.pdf>.
+Texte : <https://www.leganet.be/Legislation/Droit%20administratif/Culture/L.78.013.11.07.1978.htm> (Leganet).
 
 En vigueur : 1978-08-10 (« - La présente loi entre en vigueur 30 jours après sa promulgation. »).
 

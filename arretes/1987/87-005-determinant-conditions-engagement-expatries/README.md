@@ -1,6 +1,6 @@
 # ARRÊTÉ DÉPARTEMENTAL 87/005 du 21 janvier 1987 déterminant les conditions d’engagement des expatriés
 
-Texte : <https://www.leganet.be/Legislation/DroitSocial/Secu/AD.87.005.21.01.1987.htm> (Leganet).
+Texte : <https://www.droitcongolais.info/en/files/826.01.87-Arrete-du-21-janvier-1987_Engagement-des-expatries.pdf>.
 
 En vigueur : 1987-03-01 (« — Le présent arrêté entre en vigueur le 1er mars 1987. »).
 
@@ -16,8 +16,3 @@ En vigueur : 1987-03-01 (« — Le présent arrêté entre en vigueur le 1er mar
 | [art-007](art-007.md) | Article 7 — Il est interdit d’utiliser les jeunes diplômés expatriés sans expérience lorsq |
 | [art-008](art-008.md) | Article 8 — Tout travailleur expatrié licencié pour des raisons d’ordre disciplinaire ne p |
 | [art-009](art-009.md) | Article 9 — Excepté le représentant du capital, aucun travailleur expatrié retraité ne peu |
-| [art-010](art-010.md) | Article 10 — En cas de refus de la carte du travail par la Commission nationale de l’emplo |
-| [art-011](art-011.md) | Article 11 — En application de l’article 25 de l’ordonnance 74-098 du 6 juin 1974 portant  |
-| [art-012](art-012.md) | Article 12 — La Commission nationale de l’emploi des étrangers ne négocie les dossiers qu’ |
-| [art-013](art-013.md) | Article 13 — Sans préjudice des dispositions de l’article 302 de l’ordonnance-loi 67-310 d |
-| [art-014](art-014.md) | Article 14 — Le présent arrêté entre en vigueur le 1er mars 1987. |

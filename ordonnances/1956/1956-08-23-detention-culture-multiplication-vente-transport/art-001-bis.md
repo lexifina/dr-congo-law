@@ -1,0 +1,2 @@
+# Art. 1 er bis . [ Ord. 52-75 du 13 février 1958. — Quiconque a la jouissance d’un fonds est tenu de détruire les Eichhornia crassipes Solms qui parsèment les étangs ou pièces d’eau se trouvant dans le fonds.
+En cas d’abstention, sommation sera faite aux intéressés, par lettre recommandée, d’avoir à exécuter les travaux prescrits. Si pour une raison quelconque, les travaux ne sont pas exécutés dans le délai de 8 jours à compter de la date de la sommation, ils le seront d’office par l’administration aux frais des intéressés, sans préjudice des poursuites judiciaires.]

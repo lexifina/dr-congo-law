@@ -1,6 +1,6 @@
 # LOI N° 007/2002 DU 11 JUILLET 2002 PORTANT CODE MINIER Source : Journal Officiel n°spécial du 15 juilet 2002 Avis important aux usagers Le présent document est mis en ligne afin de permettre une première approche rapide de l’information juridique au Congo. Sa consultation ne doit en aucun cas être destinée à se substituer à celle publiée au Journal Officiel de la République Démocratique du Congo
 
-Texte : <http://www.droit-afrique.com/upload/doc/rdc/RDC-Code-2002-minier>.
+Texte : <https://www.leganet.be/Legislation/Droit%20economique/Code%20Minier/cd-codeminier.pdf> (Leganet).
 
 En vigueur : 2003-01-11 (« De l’entrée en vigueur du présent Code minier A l’exception des articles 299, 327 à 338 et 341 à 344 qui entrent en vigueur à la promulgation du présent Code, les autres dispositions de la présente loi entrent en vigueur dans les six mois après sa promulgation. »).
 

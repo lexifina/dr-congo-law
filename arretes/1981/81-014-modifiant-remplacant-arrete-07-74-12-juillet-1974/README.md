@@ -1,6 +1,6 @@
 # ARRÊTÉ DÉPARTEMENTAL 81/014 du 23 février 1981 modifiant et remplaçant l’arrêté 07/74 du 12 juillet 1974 portant règlement intérieur de la commission nationale de l’emploi des étrangers
 
-Texte : <https://www.leganet.be/Legislation/DroitSocial/AD.81.014.23.02.1981.htm> (Leganet).
+Texte : <https://www.droitcongolais.info/en/files/826.02.81-Arrete-du-23-fevrier-1981_Commission-nationale-de-l-emploi-des-etrangers_modifications.pdf>.
 
 En vigueur : 1981-02-23 (« — Le présent arrêté entre en vigueur à la date de sa signature. »).
 

@@ -1,6 +1,6 @@
 # Ordonnance n° 74-148 du 2 juillet 1974 portant mesures d’execution de la loi n° 73-021 du 20 juillet 1973 portant regime general des biens, regime foncier et immobilier et regime des suretes
 
-Texte : <https://www.leganet.be/Legislation/JO/2005/JO.15.10.2005.1.pdf> (Leganet).
+Texte : <https://www.droitcongolais.info/en/files/215.07.74-Ordonnance-du-2-juillet-1974_Regime-des-biens-fonciers_execution.pdf>.
 
 En vigueur : 1974-07-02 (« La présente Ordonnance entre en vigueur à la date de sa signature. »).
 

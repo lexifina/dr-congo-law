@@ -1,0 +1,1 @@
+ORDONNANCE 54-85 du 29 mars 1957 portant perception d’une taxe de visite sanitaire et de séjour des animaux tenus en observation dans les stations de quarantaine, ainsi qu’au barème des rémunérations dues pour les interventions chirurgicales ou médicamenteuses.

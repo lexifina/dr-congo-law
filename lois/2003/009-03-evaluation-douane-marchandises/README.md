@@ -1,6 +1,6 @@
 # Loi n° 009/03 du 18 mars 2003 relative à l’évaluation en douane des marchandises
 
-Journal officiel (JO) du 2003-10-01. Texte : <http://www.droit-afrique.com:80/upload/doc/rdc/RDC-Loi-2003-09-Evaluation-douane.pdf>.
+Journal officiel (JO) du 2003-10-01. Texte : <https://www.leganet.be/Legislation/JO/2003/JO.01.10.2003.douane.pdf> (Leganet).
 
 En vigueur : 2003-06-18 (« La présente loi entre en vigueur trois mois à dater de sa promulgation. »).
 

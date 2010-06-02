@@ -1,6 +1,6 @@
 # Decret n° 10/21 du 02 juin 2010 portant creation, organisation et fonctionnement de l’autorite de regulation des marches publics, en sigle « armp »
 
-Journal officiel (JO) du 2010-06-02. Texte : <https://www.leganet.be/Legislation/JO/2010/jos.02.06.2010.pdf> (Leganet).
+Texte : <http://www.armp-rdc.org:80/index.php/fr/reglementation-2/item/download/205_0d5ef466ed3e899355cc25024bf6e259>.
 
 En vigueur : 2010-06-02 (« Le présent Décret entre en vigueur à la date de sa signature. »).
 

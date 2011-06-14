@@ -1,0 +1,5 @@
+ARRÊTÉ MINISTÉRIEL N°022/CAB/MlNCOMPME/2011 DU 14 JUIN 2011
+RELATIF AUX MARCHANDISES PROHIBÉES OU SOUMISES À DES RESTRICTIONS
+À L'IMPORTATION ET À L'EXPORTATION
+LE MINISTRE DU COMMERCE, PETITES ET MOYENNES ENTREPRISES,
+- Vu la constitution, spécialement en son article 93 ; - Vu, la loi n° 73-001 du 5 janvier 1973 dite Loi particulière sur le Commerce, spécialement en son

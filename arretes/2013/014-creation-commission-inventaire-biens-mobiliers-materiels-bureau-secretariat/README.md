@@ -1,6 +1,6 @@
 # Arrêté ministériel n° 014/CAB.MIN.MMRPINC/13 du 16 mai 2013 portant création d’une commission d’inventaire des biens mobiliers et matériels de bureau du Secrétariat général aux Médias
 
-Journal officiel (JO) du 2014-04-01. Texte : <https://www.leganet.be/Legislation/JO/2014/Numeros/JO.01.04.2014.pdf> (Leganet).
+Journal officiel (JO) du 2014-04-01. Texte : <http://www.leganet.cd/Legislation/JO/2014/Numeros/JO.01.04.2014.pdf>.
 
 En vigueur : 2013-05-16 (« Mpemba Kitenge : Comptable Article 3 Le présent arrêté entre en vigueur à la date de signature. »).
 

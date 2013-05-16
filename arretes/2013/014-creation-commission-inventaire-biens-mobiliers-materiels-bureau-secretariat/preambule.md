@@ -1,0 +1,4 @@
+Arrêté ministériel n° 014/CAB.MIN.MMRPINC/13 du 16 mai 2013 portant création d’une commission d’inventaire des biens mobiliers et matériels de bureau du Secrétariat général aux Médias
+Le Ministre des Médias, chargé des Relations avec le Parlement et de l’Initiation à la Nouvelle Citoyenneté,
+Vu la Constitution, spécialement en son article 93 ; Vu l’Ordonnance n° 012/004 du 28 avril 2012 portant nomination des Vice-premiers Ministres, des Ministres et des Vice-ministres ; Vu l’Ordonnance n° 12/007 du 11 juin 2012 portant organisation et fonctionnement du Gouvernement, modalités pratiques de collaboration entre le Président de la République et le Gouvernement ainsi qu’entre les membres du Gouvernement ; Vu l’Ordonnance n° 12/024 du 19 juillet 2012 fixant les attributions des ministères ; Vu l’urgence ;
+ARRETE

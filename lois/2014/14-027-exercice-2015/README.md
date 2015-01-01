@@ -1,12 +1,13 @@
-# Loi de finances n° 14/027 du 31 decembre 2014 pour l’exercice 2015
+# Loi de finances n° 14/027 du 31 décembre 2014 pour l’exercice 2015
 
-Texte : <http://www.droit-afrique.com:80/upload/doc/rdc/RDC-LF-2015.pdf>.
+Journal officiel (JO) du 2015-01-05. Texte : <https://www.leganet.be/Legislation/JO/2015/Numeros/JOS.05.01.2015.pdf> (Leganet).
 
-En vigueur : 2015-01-01 (« La présente loi prend effet à compter du 1er janvier 2015. »).
+En vigueur : 2015-01-01 (« La présente Loi prend effet à compter du 1er janvier 2015. »).
 
 | Fichier | Début |
 | --- | --- |
-| [preambule](preambule.md) | LOI DE FINANCES N° 14/027 DU 31 DECEMBRE 2014 POUR L’EXERCICE 2015 L’Assemblée Nationale e |
+| [preambule](preambule.md) | Loi de finances n° 14/027 du 31 décembre 2014 pour l’exercice 2015 Exposé des motifs La Lo |
+| [art-001](art-001.md) | Article 1 La présente loi contient les dispositions relatives aux recettes et aux dépenses |
 | [art-002](art-002.md) | Article 2 Le budget du pouvoir central de l’exercice 2015 et les opérations de trésorerie  |
 | [art-003](art-003.md) | Article 3 Le budget du pouvoir central de l’exercice 2015 est constitué du budget général, |
 | [art-004](art-004.md) | Article 4 Les recettes du budget général de l’exercice 2015 du pouvoir central sont arrêté |
@@ -14,14 +15,14 @@ En vigueur : 2015-01-01 (« La présente loi prend effet à compter du 1er janvi
 | [art-006](art-006.md) | Article 6 Les mesures fiscales reprises aux articles 6, 7, 8, 9, 10, 11, 12, 13, 14, 15,16 |
 | [art-007](art-007.md) | Article 7 L’article 12 de la Loi n°004/2003 du 13 mars 2003 portant réforme des procédures |
 | [art-008](art-008.md) | Article 8 L’article 13 de la Loi n°004/2003 du 13 mars 2003 portant réforme des procédures |
-| [art-009](art-009.md) | Article 9 6 L’article 23 de la Loi n°004/2003 du 13 mars 2003 portant réforme des procédur |
+| [art-009](art-009.md) | Article 9 L’article 23 de la Loi n°004/2003 du 13 mars 2003 portant réforme des procédures |
 | [art-010](art-010.md) | Article 10 Il est ajouté à la Loi n°004/2003 du 13 mars 2003 portant réforme des procédure |
 | [art-011](art-011.md) | Article 11 Il est ajouté à la Loi n°004/2003 du 13 mars 2003 portant réforme des procédure |
 | [art-012](art-012.md) | Article 12 Il est ajouté à la Loi n°004/2003 du 13 mars 2003 portant réforme des procédure |
 | [art-013](art-013.md) | Article 13 L’alinéa 3 de l’article 43 de la Loi n°004/2003 du 13 mars 2003 portant réforme |
 | [art-014](art-014.md) | Article 14 L’article 98 bis de la Loi n°004/2003 du 13 mars 2003 portant réforme des procé |
 | [art-015](art-015.md) | Article 15 L’article 109 bis de la Loi n°004/2003 du 13 mars 2003 portant réforme des proc |
-| [art-016](art-016.md) | Article 16 12 L’article 110 de la Loi n° 004/2003 du 13 mars 2003 portant réforme des proc |
+| [art-016](art-016.md) | Article 16 L’article 110 de la Loi n° 004/2003 du 13 mars 2003 portant réforme des procédu |
 | [art-017](art-017.md) | Article 17 Le paragraphe 1er de l’article 42 de l’Ordonnance-loi n° 69/009 du 10 février 1 |
 | [art-018](art-018.md) | Article 18 Il est ajouté à l’article 7 de l’Ordonnance-loi n° 10/001 du 20 août 2010 porta |
 | [art-019](art-019.md) | Article 19 Il est ajouté à l’article 15 de l’Ordonnance-loi n° 10/001 du 20 août 2010 port |
@@ -45,4 +46,4 @@ En vigueur : 2015-01-01 (« La présente loi prend effet à compter du 1er janvi
 | [art-037](art-037.md) | Article 37 Pour un suivi efficient de l’exécution du budget et une meilleure appréciation  |
 | [art-038](art-038.md) | Article 38 Les annexes I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII et XIV font  |
 | [art-039](art-039.md) | Article 39 Toutes les dispositions antérieures contraires à la présente loi sont abrogées. |
-| [art-040](art-040.md) | Article 40 La présente loi prend effet à compter du 1er janvier 2015. Fait à Lubumbashi, l |
+| [art-040](art-040.md) | Article 40 La présente Loi prend effet à compter du 1er janvier 2015. Fait à Lubumbashi, l |

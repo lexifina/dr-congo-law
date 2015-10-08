@@ -1,6 +1,6 @@
 # Arrêté ministériel n°048/CAB/VPM/METPS/ 2015 du 08 octobre 2015 modifiant et complétant l’Arrêté ministériel n° 12/CAB.MIN/TPS/ar/NK/054/ du 12 octobre 2004 fixant les modalités de la représentation et de recours électoral des travailleurs dans les entreprises ou les établissements de toute nature Le Vice-premier Ministre, Ministre de l’Emploi, Travail, et Prévoyance Sociale
 
-Journal officiel (JO) du 2015-11-01. Texte : <https://www.leganet.be/Legislation/JO/2015/Numeros/JO.01.11.2015.pdf> (Leganet).
+Journal officiel (JO) du 2015-10-08. Texte : <https://www.droitcongolais.info/files/827.10.15-Arrete-du-8-octobre-2015_Travailleurs-dans-les-entreprises_representation_modifications.pdf>.
 
 En vigueur : 2015-10-08 (« Le présent Arrêté entre en vigueur le jour de sa signature. »).
 
@@ -50,5 +50,5 @@ En vigueur : 2015-10-08 (« Le présent Arrêté entre en vigueur le jour de sa 
 | [art-041](art-041.md) | Article 41 Les dispositions du présent arrêté constituent des normes minima qui peuvent êt |
 | [art-042](art-042.md) | Article 42 Les contrevenants aux dispositions du présent arrêté sont passibles des peines  |
 | [art-043](art-043.md) | Article 43 Sont abrogées toutes les dispositions antérieures contraires au présent Arrêté. |
-| [art-044](art-044.md) | Article 44 Le présent Arrêté entre en vigueur le jour de sa signature. 37 38 Journal Offic |
+| [art-044](art-044.md) | Article 44 Le présent Arrêté entre en vigueur le jour de sa signature. 37 38 1er novembre  |
 | [art-045](art-045.md) | Article 45 Le Secrétaire général à l’Emploi et au Travail et l’Inspecteur général du Trava |

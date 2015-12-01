@@ -20,6 +20,7 @@ Il est à signaler que le COMESA a mis en place une Zone de Libre Echange opéra
 La présente loi vise à formaliser l’intégration de la République Démocratique du Congo dans cette Zone de
 9
 10
+Journal Officiel - Banque des Données Juridiques - 2016
 15 décembre 2015
 Journal Officiel de la République Démocratique du Congo
 Première partie - numéro 24

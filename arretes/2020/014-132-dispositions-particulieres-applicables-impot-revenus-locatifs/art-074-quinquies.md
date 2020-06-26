@@ -1,0 +1,2 @@
+# Article 74 quinquies
+(créé par la L.F. n° 18/025 du 13 décembre 2018) Toute personne physique ou morale assujettie à la taxe sur la valeur ajoutée qui corrompt délibérément le fonctionnement du dispositif électronique fiscal est soumise au paiement d’une amende de 5.000.000,00 de Francs congolais. En cas de récidive, l’amende est triplée. [Les dispositions de cet article 74 quinquies s’appliquent à compter de la date qui sera fixée par Arrêté du Ministre ayant les Finances dans ses attributions].

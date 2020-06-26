@@ -1,0 +1,2 @@
+# Article 74 quater
+(créé par la L.F. n° 17/005 du 23 juin 2017) Le défaut d’utilisation, par l’assujetti à la taxe sur la valeur ajoutée, du dispositif électronique fiscal lors de ses transactions est sanctionné par une amende égale à 10.000.000,00 de Francs congolais. [Les dispositions de cet article 74 quater s’appliquent à compter de la date qui sera fixée par Arrêté du Ministre ayant les Finances dans ses attributions].

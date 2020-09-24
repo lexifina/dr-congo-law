@@ -3,3 +3,8 @@ Pour la motivation de son personnel et conformément aux avantages reconnus dans
 Article 3
 La présente Ordonnance entre en vigueur à la date de sa signature.
 Fait à Kinshasa, le 24 septembre 2020.
+Félix-Antoine TSHISEKEDI TSHILOMBO
+Sylvestre Ilunga Ilunkamba
+Premier ministre
+17
+18

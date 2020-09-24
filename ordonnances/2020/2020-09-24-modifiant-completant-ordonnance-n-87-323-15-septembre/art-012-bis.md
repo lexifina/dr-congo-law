@@ -6,4 +6,5 @@ Ils peuvent requérir un accès en lecture à toutes les bases de données et ap
 L’obligation du secret professionnel n’est pas opposable aux Inspecteurs des Finances dans l’exercice de leurs fonctions sous réserve des dispositions légales particulières ».
 Article 2 :
 Il est ajouté un chapitre III bis intitulé « Des ressources », qui est composé des articles 12 ter et 12 quater ainsi libellés.
-« Chapitre III bis : Des ressources de l’Inspection Générale des Finances
+« Chapitre III bis :
+Des ressources de l’Inspection Générale des Finances

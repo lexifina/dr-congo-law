@@ -1,0 +1,5 @@
+# Article 25 bis
+(inséré par l’article 2 de l’Ordonnance-loi n° 23/007 du 03 mars 2023 modifiant et complétant la Loi n° 11/009 du 9 juillet 2011 portant principes fondamentaux relatifs à la protection de l’environnement)
+Il est institué en République Démocratique du Congo une taxe sur les émissions de dioxydes de carbone et les gaz équivalents au dioxyde de carbone, appelée « taxe carbone ».
+La taxe carbone s'applique à toute personne, physique ou morale, de droit congolais ou de droit étranger, dont les activités émettent des gaz à effet de serre au-delà d’un seuil défini par Arrêté interministériel du Ministre ayant l’Environnement dans ses attributions et les Ministres sectoriels concernés par les émissions de gaz à effet de serre.
+Un Arrêté interministériel des Ministres ayant l'Environnement et les Finances dans leurs attributions ainsi que les Ministres des secteurs concernés par les émissions de gaz à effet de serre fixe le taux et les modalités de recouvrement de la taxe carbone.

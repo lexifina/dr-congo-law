@@ -1,0 +1,3 @@
+# Article 98 quater
+(Ajouté par l’article 42 de la Loi de Finances n°20/020 du 28 décembre 2020)
+Est sanctionné d’une astreinte d’un montant en francs congolais équivalent à USD 1.000 par jour de retard, conformément à la Loi n°007/2002 du 11 juillet 2002 portant Code Minier, telle que modifiée et complétée par la Loi n°18/001 du 09 mars 2018 et au Décret n°038/2003 du 26 mars 2003 portant Règlement Minier, tel que modifié et complété par le Décret n°18/024 du 08 juin 2018, tout titulaire d’un droit minier ou de carrière, n’ayant pas communiqué les rapports périodiques obligatoires dans le délai règlementaire.

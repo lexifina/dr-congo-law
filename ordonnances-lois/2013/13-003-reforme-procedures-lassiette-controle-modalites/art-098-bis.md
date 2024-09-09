@@ -1,0 +1,4 @@
+# Article 98 bis
+(modifié et complété par l’article 54 de la Loi de Finances n°21/029 du 31 décembre 2021)
+Toute personne morale ou physique qui se retrouve dans l’un des cas prévus au point d de l’article 1er de l’Ordonnance-loi n°13/003 du 23 février 2013 portant réforme des procédures relatives à l’assiette, au contrôle et aux modalités de recouvrement des recettes non fiscales est sanctionnée d’une astreinte égale à l’équivalent en Francs congolais de USD 100 pour une personne morale et de USD 25 pour une personne physique, par jour de retard jusqu’au jour de parfaite exécution de l’obligation.
+Sans préjudices des peines prévues par le Code Pénal, la communication des faux renseignements ou documents est sanctionnée par une amende égale à l’équivalent en francs congolais de USD 5.000 à USD 10.000, pour les personnes morales et de USD 500 à USD 1.000 pour les personnes physiques.

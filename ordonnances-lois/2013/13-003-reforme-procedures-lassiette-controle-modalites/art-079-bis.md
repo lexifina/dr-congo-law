@@ -1,0 +1,4 @@
+# Article 79 bis
+(ajouté par l’article 34 de la Loi de Finances n°15/021 du 31 décembre 2015, modifié et complété par l’article 87 de la Loi de Finances n°22/071 du 28 décembre 2022 pour l’exercice 2023) :
+Le délai prévu à l’article 79 de la présente Ordonnance Loi est interrompu par la notification de redressement ou note de perception des droits dus, par la déclaration souscrite par l’assujetti ou tout autre acte reconnaissant des droits dus au Trésor Public ou la notification d’un procès- verbal de constat d’infraction en matière de recettes non fiscales.
+Lorsqu’il a été révélé ou découvert l’existence de fraudes affectant les recettes non fiscales, l’Administration des Recettes non Fiscales peut exercer son droit de contrôle ou de rappel sur un exercice déjà prescrit. Dans ce cas, elle dispose d’un délai d’un an à dater de la révélation ou découverte des faits frauduleux pour notifier des droits dus.
